@@ -216,3 +216,16 @@ Sunday routine not yet configured. First automated entry expected: 2026-06-14 (S
   - [ ] Write personal interview prep doc (5 decisions, Selenium story, Claude Code in QA, 3–4 SDET/System Design scenarios)
   - [ ] SDET / Track A: 2–3 timed mock coding interviews (Python)
 - Risk: slipping — 0 of 3 tasks done with 1 day left in the cycle; persistent zero-completion pattern since Cycle 5; cycle closes tomorrow.
+
+---
+
+## 2026-11-28 (Cycle 12, week 1 of 2) — Auto check
+
+- Tasks: 0 of 4 done
+- Days remaining in cycle: 8
+- Outstanding tasks:
+  - [ ] Honest read on current state: offer in hand? still searching? pivot again?
+  - [ ] Explicit AWS decision: start the arc, defer further, or kill permanently. Any of the three is fine. Undecided is the problem.
+  - [ ] SDET go/no-go: honest read on SDET interview-readiness — apply to SDET roles alongside QE, or fold the DSA/perf/system-design learnings into v5.
+  - [ ] Draft v5 plan based on outcome — bring it back to Claude for brainstorming.
+- Risk: slipping — 0 of 4 tasks started entering week 1 of 2; persistent zero-completion pattern across Cycles 5–11; 8 days remain to complete all 4 decision tasks.
