@@ -229,3 +229,16 @@ Sunday routine not yet configured. First automated entry expected: 2026-06-14 (S
   - [ ] SDET go/no-go: honest read on SDET interview-readiness — apply to SDET roles alongside QE, or fold the DSA/perf/system-design learnings into v5.
   - [ ] Draft v5 plan based on outcome — bring it back to Claude for brainstorming.
 - Risk: slipping — 0 of 4 tasks started entering week 1 of 2; persistent zero-completion pattern across Cycles 5–11; 8 days remain to complete all 4 decision tasks.
+
+---
+
+## 2026-12-05 (Cycle 12, week 2 of 2) — Auto check
+
+- Tasks: 0 of 4 done
+- Days remaining in cycle: 1
+- Outstanding tasks:
+  - [ ] Honest read on current state: offer in hand? still searching? pivot again?
+  - [ ] Explicit AWS decision: start the arc, defer further, or kill permanently. Any of the three is fine. Undecided is the problem.
+  - [ ] **SDET go/no-go:** honest read on SDET interview-readiness — apply to SDET roles alongside QE, or fold the DSA/perf/system-design learnings into v5.
+  - [ ] Draft v5 plan based on outcome — bring it back to Claude for brainstorming.
+- Risk: slipping — 0 of 4 tasks done with 1 day left; this is the final cycle of the roadmap, closing tomorrow.
